@@ -55,8 +55,8 @@ yesBtn.addEventListener("click", () => {
   container.innerHTML = `
     <h1 style="color:#ff4d88;">Yay 💖 I knew it!!!</h1>
     <p style="font-size: 20px;">The best choice in your life!!! 🌹</p>
-    <p style="font-size: 20px;"><a href="https://www.google.com/maps/place/DAISO+Ikebukuro/@35.730649,139.7078483,16z/data=!3m2!4b1!5s0x60188d5d0a47ec79:0xaef7657c1a44ae73!4m6!3m5!1s0x60188d7ce43caf6b:0xa87318cd745473c6!8m2!3d35.730649!4d139.7104232!16s%2Fg%2F11tp46zt1_?entry=ttu&g_ep=EgoyMDI2MDIxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank">See you here at around 12 p.m</a></p>
     <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnhkNXVwNzZscW9mczZhbGt6N3N3cmwyaGZoaXVlY3pwajVhMTU3aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rp2hwwCjYFRaO9ZAts/giphy.gif" width="200">
   `;
 
 });
+
